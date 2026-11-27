@@ -114,6 +114,7 @@
       // Cookies
       cookie_title: 'Uso de Cookies',
       cookie_accept: 'Aceptar todas',
+      cookie_reject: 'Rechazar',
 
       // Modal de apartamento
       modal_published: 'Publicación',
@@ -278,6 +279,7 @@
       // Cookies
       cookie_title: 'Cookie use',
       cookie_accept: 'Accept all',
+      cookie_reject: 'Reject',
 
       // Apartment modal
       modal_published: 'Listing',

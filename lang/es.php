@@ -77,6 +77,7 @@ return [
     'form_status' => 'Abriendo WhatsApp con tu mensaje listo para enviar.',
     'cookie_title' => 'Uso de Cookies',
     'cookie_accept' => 'Aceptar todas',
+    'cookie_reject' => 'Rechazar',
     'modal_published' => 'Publicación',
     'modal_description' => 'Descripción',
     'modal_features' => 'Características y servicios',

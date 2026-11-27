@@ -1291,15 +1291,17 @@
   <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-300" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12s-4 9-8 9-8-9-8-9 4-9 8-9 8 9 8 9Z"/><circle cx="12" cy="12" r="3" /></svg>
   <div>
     <h3 class="font-medium text-slate-100">Uso de Cookies</h3>
-    <p class="text-slate-400 text-sm">Usamos cookies para mejorar tu experiencia en nuestro sitio. Al hacer clic en “Aceptar todas”, acepta nuestro uso de cookies según nuestra <a href="cookies.html" class="underline text-slate-400">Política de Cookies</a>.</p>
+    <p class="text-slate-400 text-sm">Usamos cookies para mejorar tu experiencia en nuestro sitio. Puedes aceptarlas o rechazarlas según nuestra <a href="cookies.html" class="underline text-slate-400">Política de Cookies</a>.</p>
   </div>
   <button id="cookie-accept" class="mt-4 w-full rounded-md bg-[#C5A059] px-6 py-2 text-sm font-bold text-[#0F172A] hover:bg-[#D4B26D] transition">Aceptar todas</button>
+  <button id="cookie-reject" data-i18n="cookie_reject" class="mt-2 w-full rounded-md border border-[#C5A059] px-6 py-2 text-sm font-bold text-[#C5A059] hover:bg-[#C5A059]/10 transition">Rechazar</button>
 </div>
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   const banner = document.getElementById('cookie-banner');
   const acceptBtn = document.getElementById('cookie-accept');
+  const rejectBtn = document.getElementById('cookie-reject');
 
   if (localStorage.getItem('cookiesAccepted') === 'true') {
     banner.style.display = 'none';
@@ -1314,6 +1316,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   acceptBtn.addEventListener('click', () => {
     localStorage.setItem('cookiesAccepted', 'true');
+    banner.style.transition = 'transform 300ms ease, opacity 300ms ease';
+    banner.style.transform = 'translateY(2rem)';
+    banner.style.opacity = '0';
+    setTimeout(() => {
+      banner.style.display = 'none';
+    }, 350);
+  });
+
+  rejectBtn.addEventListener('click', () => {
+    localStorage.setItem('cookiesAccepted', 'false');
     banner.style.transition = 'transform 300ms ease, opacity 300ms ease';
     banner.style.transform = 'translateY(2rem)';
     banner.style.opacity = '0';
