@@ -168,12 +168,12 @@ if (isset($_GET['format']) && (string) $_GET['format'] === 'json') {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="page_title_apartments">Apartamentos Reserva del Mar by Nestor Echeverry | Apartamentos amoblados en Santa Marta</title>
-  <meta name="description" content="Apartamentos amoblados en Santa Marta con playa privada y vista al mar en Playa Salguero, Bello Horizonte y Rodadero Sur. Cotiza por WhatsApp." data-i18n-content="meta_description_apartments">
+  <title>Catálogo de Apartamentos en Santa Marta | Apartamentos Reserva del Mar by Nestor Echeverry</title>
+  <meta name="description" content="Explora los apartamentos amoblados frente al mar en Santa Marta de Apartamentos Reserva del Mar by Nestor Echeverry en Playa Salguero, Bello Horizonte y Rodadero Sur. Cotiza directo.">
   <meta name="keywords" content="apartamentos amoblados en Santa Marta, arriendo vacacional Playa Salguero, apartamentos frente al mar Santa Marta, apartamentos Rodadero Sur, apartamentos Bello Horizonte, Reserva del Mar">
   <meta name="author" content="Apartamentos Reserva del Mar by Néstor Echeverry">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://apartamentosreservadelmar.com.co/apartamentos.html">
+  <link rel="canonical" href="https://apartamentosreservadelmar.com.co/apartamentos">
   <meta name="geo.region" content="CO-MAG">
   <meta name="geo.placename" content="Santa Marta, Magdalena, Colombia">
   <meta name="geo.position" content="11.188704;-74.233854">
@@ -541,7 +541,7 @@ if (isset($_GET['format']) && (string) $_GET['format'] === 'json') {
               ?>
               <article class="group flex h-full flex-col overflow-hidden rounded-3xl bg-white rdm-shadow-card rdm-card-hover ring-1 ring-slate-900/5 transition duration-300">
                 <div class="relative aspect-[4/3] overflow-hidden bg-slate-100">
-                  <img src="<?= htmlspecialchars($image) ?>" alt="<?= htmlspecialchars((string) $apartment['titulo']) ?> - Apartamento amoblado en <?= htmlspecialchars($building) ?>, Santa Marta" loading="lazy" decoding="async" class="h-full w-full object-cover object-[center_30%] transition duration-500 group-hover:scale-[1.04]">
+                  <img src="<?= htmlspecialchars($image) ?>" alt="<?= htmlspecialchars((string) $apartment['titulo']) ?> - Apartamento amoblado en <?= htmlspecialchars($building) ?>, Santa Marta - Apartamentos Reserva del Mar by Nestor Echeverry" loading="lazy" decoding="async" class="h-full w-full object-cover object-[center_30%] transition duration-500 group-hover:scale-[1.04]">
                   <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0F172A]/35 via-transparent to-transparent"></div>
                   <span data-no-translate class="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-[#0F172A]/90 px-3 py-1.5 text-xs font-bold text-white shadow-sm backdrop-blur">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5 text-[#C5A059]" aria-hidden="true">
